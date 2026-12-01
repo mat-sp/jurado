@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Jurado · Fotografía matemática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="access" class="access" aria-labelledby="access-title">
+    <div class="access-card"><p class="eyebrow">IES Sancti Petri · Concurso 2026–27</p><h1 id="access-title">Acceso del<br><em>jurado.</em></h1>
+      <p>Selecciona tu nombre y escribe la clave para valorar las fotografías.</p>
+      <form id="access-form"><label for="teacher">Profesor/a</label><select id="teacher" required><option value="">Selecciona tu nombre</option><option>Mª Jesús</option><option>Diego</option><option>Lucía</option><option>Carmen</option><option>Juana</option><option>David</option><option>Mª Carmen</option></select><label for="pin">Clave de acceso</label><input id="pin" type="password" autocomplete="off" required><button type="submit" id="access-button">Entrar</button></form>
+      <p id="access-status" role="status" aria-live="polite"></p><a id="login-link" class="login-link" href="#" target="_blank" rel="noopener" hidden>Activar cuenta corporativa</a>
+    </div>
+  </section>
+  <div id="jury-app" hidden>
+  <header class="top">
+    <div><p class="eyebrow">IES Sancti Petri · Departamento de Matemáticas</p><h1>Fotografía<br><em>matemática.</em></h1></div>
+    <div class="top-right"><span class="edition">Concurso 2026–27</span><p>Elige tus seis fotografías favoritas, en orden de preferencia.</p></div>
+  </header>
+  <main>
+    <section class="controls" aria-label="Identificación y estado">
+      <strong id="teacher-name"></strong><button id="exit" type="button" class="exit">Salir</button>
+      <span id="progress" role="status">Selecciona tu nombre para comenzar</span>
+    </section>
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-title"><h2 id="gallery-title">Todas las fotografías</h2><p id="count"></p></div>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+  <aside class="ballot" aria-labelledby="ballot-title"><div class="ballot-heading"><div><p class="eyebrow">Tu selección</p><h2 id="ballot-title">Seis puestos, un voto.</h2></div><p>El 1.º recibe 6 puntos; el 6.º, 1 punto.</p></div><ol id="slots" class="slots"></ol><div class="actions"><span id="save-status" aria-live="polite"></span><button id="submit" type="button" disabled>Enviar valoración</button></div></aside>
+  <dialog id="detail" aria-labelledby="detail-title"><button id="close" class="close" aria-label="Cerrar fotografía">×</button><div class="detail-inner"><img id="detail-image" alt=""><div class="detail-copy"><span id="detail-id" class="eyebrow"></span><h2 id="detail-title"></h2><p id="detail-explanation"></p><button id="detail-select" type="button">Añadir a mi selección</button></div></div></dialog>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <iframe id="vote-frame" name="vote-frame" title="Envío de valoración" hidden></iframe>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
